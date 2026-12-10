@@ -1,0 +1,6 @@
+{
+  "name": "AudioMax",
+  "description": "Impede que o Android reduza o áudio Bluetooth A2DP estéreo para HFP/SCO durante chamadas VoIP e uso de microfone, mantendo qualidade máxima com suporte nativo e Shizuku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

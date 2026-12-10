@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">AudioMax</string>
+
+    <!-- Header & Status -->
+    <string name="app_tagline">Proteção Bluetooth A2DP Estéreo</string>
+    <string name="status_active">ATIVO</string>
+    <string name="status_standby">EM ESPERA</string>
+
+    <!-- Main Action -->
+    <string name="action_enable_protection">Ativar Proteção de Áudio Máximo</string>
+    <string name="action_protection_active">Proteção de Áudio Máximo Ativa</string>
+    <string name="action_protection_hint_off">Toque para impedir quedas para HFP/SCO em chamadas VoIP</string>
+    <string name="action_protection_hint_on">Monitorando chamadas VoIP e microfone em tempo real</string>
+
+    <!-- Status Card -->
+    <string name="card_status_title">Telemetria em Tempo Real</string>
+    <string name="label_current_mode">Modo atual</string>
+    <string name="label_active_output">Dispositivo de saída ativo</string>
+    <string name="label_active_mic">Microfone ativo</string>
+    <string name="label_shizuku_status">Status do Shizuku</string>
+    <string name="label_bluetooth_codec">Codec Bluetooth</string>
+    <string name="label_sco_blocked">Quedas SCO bloqueadas</string>
+
+    <!-- Modes -->
+    <string name="mode_normal">Normal</string>
+    <string name="mode_voip">Chamada VoIP</string>
+    <string name="mode_carrier">Ligação Operadora</string>
+    <string name="mode_ringtone">Chamando</string>
+    <string name="mode_screening">Triagem de Chamada</string>
+
+    <!-- Devices -->
+    <string name="device_bt_a2dp_stereo">Bluetooth A2DP Estéreo</string>
+    <string name="device_bt_a2dp_named">Bluetooth A2DP Estéreo (%1$s)</string>
+    <string name="device_bt_sco">Bluetooth HFP/SCO (Baixa Qualidade)</string>
+    <string name="device_bt_le_audio">Bluetooth LE Audio</string>
+    <string name="device_speaker">Alto-falante do Celular</string>
+    <string name="device_earpiece">Auricular Interno</string>
+    <string name="device_wired_headset">Fone com Fio Estéreo</string>
+    <string name="device_usb_audio">Áudio USB Estéreo</string>
+    <string name="device_default_output">Saída Padrão do Sistema</string>
+
+    <string name="mic_internal">Microfone Interno do Celular</string>
+    <string name="mic_internal_recording">Microfone Interno do Celular (Em uso)</string>
+    <string name="mic_bt_sco">Microfone Bluetooth SCO</string>
+    <string name="mic_wired">Microfone do Fone com Fio</string>
+    <string name="mic_usb">Microfone USB</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_active">Ativo</string>
+    <string name="shizuku_native">Modo Nativo</string>
+    <string name="shizuku_unauthorized">Autorizar Shizuku</string>
+    <string name="shizuku_not_running">Modo Nativo (Shizuku parado)</string>
+    <string name="action_authorize_shizuku">Autorizar Shizuku</string>
+    <string name="action_force_max_codec">Forçar Codec Máximo</string>
+    <string name="codec_native_auto">Gerenciado pelo Sistema (A2DP)</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">Permissões Necessárias</string>
+    <string name="permissions_all_granted">Todas as permissões concedidas</string>
+    <string name="permissions_missing_desc">Conceda as permissões para monitorar Bluetooth, microfone e manter o serviço ativo.</string>
+    <string name="action_grant_permissions">Conceder Permissões</string>
+    <string name="action_open_settings">Abrir Configurações</string>
+    <string name="perm_bluetooth">Bluetooth</string>
+    <string name="perm_microphone">Microfone</string>
+    <string name="perm_notifications">Notificações</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Proteção de Áudio Máximo</string>
+    <string name="notif_channel_desc">Mantém o áudio Bluetooth em A2DP estéreo durante chamadas VoIP</string>
+    <string name="notif_title">AudioMax ativo</string>
+    <string name="notif_text_normal">Bluetooth A2DP estéreo protegido em segundo plano</string>
+    <string name="notif_text_voip">Chamada VoIP protegida • A2DP Estéreo + Microfone Interno</string>
+    <string name="notif_action_stop">Desativar</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_toggle_protection">Alternar Proteção de Áudio Máximo</string>
+    <string name="cd_mode_icon">Ícone do modo de áudio atual</string>
+    <string name="cd_output_icon">Ícone do dispositivo de saída</string>
+    <string name="cd_mic_icon">Ícone do microfone ativo</string>
+    <string name="cd_shizuku_icon">Ícone de status do Shizuku</string>
+    <string name="cd_permission_status">Status da permissão</string>
+</resources>
